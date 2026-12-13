@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SmallPR.Views.RegisterPage">
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Label Text="הרשמה" />
+
+        <Entry Placeholder="שם משתמש" Text="{Binding Username}" />
+        <Entry Placeholder="אימייל" Text="{Binding Email}" />
+        <Entry Placeholder="סיסמה" Text="{Binding Password}" />
+
+        <Button Text="הירשם" Command="{Binding RegisterCommand}" />
+
+        <Label Text="{Binding Message}" />
+    </VerticalStackLayout>
+</ContentPage>
